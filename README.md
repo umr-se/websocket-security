@@ -136,9 +136,7 @@ Testing focused on:
 
 ## Grafana Dashboard
 
-The project includes a Grafana dashboard screenshot demonstrating the monitoring setup and application metrics.
-
-![Grafana Monitoring Dashboard](screenshots/grafana-dashboard.png)
+The project includes a Grafana dashboard screenshots demonstrating the monitoring setup and application metrics.
 
 <img width="1255" height="333" alt="panel_4" src="https://github.com/user-attachments/assets/0dae1a5d-3cc7-4d11-8aac-fd634932acb0" />
 <img width="1253" height="336" alt="panel_1" src="https://github.com/user-attachments/assets/be96c339-1e1f-4cd3-912d-84c1e6f1dc8f" />
