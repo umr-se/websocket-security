@@ -1,0 +1,4 @@
+.venv/
+.env
+readme.txt
+__pycache__/
